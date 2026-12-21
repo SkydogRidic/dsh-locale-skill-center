@@ -1,0 +1,12 @@
+packages:
+  - '.'
+
+# pnpm 11 blocks dependency lifecycle scripts unless they are listed here.
+# esbuild's install step is used for local builds; the optional DSH-provided
+# native helpers are not needed for this plugin's build or tests.
+allowBuilds:
+  esbuild: true
+  '@deepseek-ai/dsh-subprocess-local': false
+  koffi: false
+  node-pty: false
+  protobufjs: false

@@ -1,0 +1,4 @@
+# Bundle patch for dsh-locale-skill-center. Installed as a profile bundle layer.
+- insert:
+    - id: locale-skill-center
+      name: dsh-locale-skill-center
